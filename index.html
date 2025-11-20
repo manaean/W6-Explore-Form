@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>User Registration Form</h2>
+
+    <form>
+
+        <label for="fullname">Full Name:</label>
+        <small class="hint">Please enter your full name.</small>
+        <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+
+        <label for="email">Email:</label>
+        <small class="hint">Please provide a valid email address.</small>
+        <input type="email" id="email" name="email" placeholder="Email Address" required>
+
+        <label for="password">Password:</label>
+        <small class="hint">Create a strong password.</small>
+        <input type="password" id="password" name="password" placeholder="Password">
+
+        <label for="age">Age:</label>
+        <small class="hint">Enter your current age.</small>
+        <input type="number" id="age" name="age" min="1" max="100">
+
+        <label>Gender:</label>
+        <small class="hint">Select your gender.</small>
+
+        <div class="gender-group">
+            <label class="inline-option">
+                <input type="radio" name="gender" value="male"> Male
+            </label>
+
+            <label class="inline-option">
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+
+            <label class="inline-option">
+                <input type="radio" name="gender" value="rather not say"> Rather not say
+            </label>
+        </div>
+
+        <label for="birthdate">Birthdate:</label>
+        <small class="hint">Choose your date of birth.</small>
+        <input type="date" id="birthdate" name="birthdate">
+
+        <label for="country">Country:</label>
+        <small class="hint">Select your country from the list.</small>
+        <select id="country" name="country">
+            <option value="">--Select Country--</option>
+            <option value="cambodia">Cambodia</option>
+            <option value="korea">Korea</option>
+            <option value="china">China</option>
+            <option value="usa">USA</option>
+        </select>
+
+        <label for="subscribe" class="inline-option">
+            <input type="checkbox" id="subscribe" name="subscribe" value="newsletter">
+            Subscribe to the newest update information:
+        </label>
+        <small class="hint">Tick this box if you would like to receive news and updates.</small>
+
+        <button type="submit">Submit</button>
+        <small class="hint center">Press this button to submit your details.</small>
+
+    </form>
+
+</bo
